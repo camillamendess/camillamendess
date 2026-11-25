@@ -1,8 +1,8 @@
 <p>Olá, eu sou Camilla! Bem-vindo(a) ao meu GitHub! <br>Aqui você encontra projetos que refletem minha paixão e dedicação ao desenvolvimento full stack.<br>
-    Atualmente, estou me especializando em tecnologias como TypeScript, Node.js, Nest.js, React, Next.js e TailwindCSS.<br>
+    Atualmente, estou me especializando em desenvolvimento Frontend na plataforma Shopify usando Liquid e Hydrogen.<br>
     <br>
     <i>Hello, I am Camilla! Welcome to my GitHub! <br>Here you’ll find projects that reflect my passion and dedication to full stack development.<br>
-    I’m currently specializing in technologies such as TypeScript, Node.js, Nest.js, React, Next.js and TailwindCSS.</i><br>
+    I’m currently specializing in frontend development in Shopify with Liquid and Hydrogen.</i><br>
     <h3>Social Media</h3>
     <a href="https://www.linkedin.com/in/camillamendess/">
         <img src="https://img.shields.io/badge/LinkedIn-312E38?style=flat-square&logo=linkedin" alt="LinkedIn">
