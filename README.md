@@ -1,8 +1,11 @@
-<p>Olá, eu sou Camilla! Bem-vindo(a) ao meu GitHub! <br>Aqui você encontra projetos que refletem minha paixão e dedicação ao desenvolvimento full stack.<br>
-    Atualmente, estou me especializando em desenvolvimento Frontend na plataforma Shopify usando Liquid e Hydrogen.<br>
+<p>Olá, eu sou Camilla! Bem-vindo(a) ao meu GitHub! <br>
+    Sou desenvolvedora front-end na Shakers, com foco em e-commerce na plataforma Shopify.<br>
+    Atualmente meu foco está em tecnologias como Liquid, Hydrogen, React e TypeScript, resolvendo problemas reais, trazendo resultado para os clientes e melhorando a experiência de compra dos usuários.<br>
     <br>
-    <i>Hello, I am Camilla! Welcome to my GitHub! <br>Here you’ll find projects that reflect my passion and dedication to full stack development.<br>
-    I’m currently specializing in frontend development in Shopify with Liquid and Hydrogen.</i><br>
+    <i>Hello, I am Camilla! Welcome to my GitHub! <br>
+    I’m a front-end developer at Shakers, focused on e-commerce on the Shopify platform.<br>
+    I currently focus on technologies such as Liquid, Hydrogen, React and TypeScript, solving real problems, delivering results for clients and improving the shopping experience for users.</i>
+</p>
     <h3>Social Media</h3>
     <a href="https://www.linkedin.com/in/camillamendess/">
         <img src="https://img.shields.io/badge/LinkedIn-312E38?style=flat-square&logo=linkedin" alt="LinkedIn">
@@ -20,8 +23,9 @@
 
 ### Languages
 
-![JavaScript](https://img.shields.io/badge/javascript-312E38?style=for-the-badge&logo=javascript)
 ![TypeScript](https://img.shields.io/badge/typescript-312E38?style=for-the-badge&logo=typescript)
+![JavaScript](https://img.shields.io/badge/javascript-312E38?style=for-the-badge&logo=javascript)
+![Liquid](https://img.shields.io/badge/liquid-312E38?style=for-the-badge&logo=shopify)
 ![Java](https://img.shields.io/badge/java-312E38?style=for-the-badge&logo=openjdk)
 ![C++](https://img.shields.io/badge/C++-312E38?style=for-the-badge&logo=c%2B%2B)
 
@@ -29,19 +33,28 @@
 
 ### Technologies & Frameworks
 
-![HTML5](https://img.shields.io/badge/html5-312E38?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/css3-312E38?style=for-the-badge&logo=css3)
-![Node](https://img.shields.io/badge/node.js-312E38?style=for-the-badge&logo=node.js)
+**Front-end & Shopify**
+
+![Shopify](https://img.shields.io/badge/shopify-312E38?style=for-the-badge&logo=shopify)
+![Hydrogen](https://img.shields.io/badge/hydrogen-312E38?style=for-the-badge&logo=shopify)
 ![React](https://img.shields.io/badge/react-312E38?style=for-the-badge&logo=react)
 ![Next.js](https://img.shields.io/badge/next.js-312E38?style=for-the-badge&logo=nextdotjs)
-![MongoDB](https://img.shields.io/badge/mongodb-312E38?style=for-the-badge&logo=mongodb)
-![MySQL](https://img.shields.io/badge/mysql-312E38?style=for-the-badge&logo=mysql)
-![Shopify](https://img.shields.io/badge/shopify-312E38?style=for-the-badge&logo=shopify)
-![WordPress](https://img.shields.io/badge/wordpress-312E38?style=for-the-badge&logo=wordpress)
-![Styled Components](https://img.shields.io/badge/styled%20components-312E38?style=for-the-badge&logo=styled-components)
+![React Native](https://img.shields.io/badge/react%20native-312E38?style=for-the-badge&logo=react)
+![HTML5](https://img.shields.io/badge/html5-312E38?style=for-the-badge&logo=html5)
+![CSS3](https://img.shields.io/badge/css3-312E38?style=for-the-badge&logo=css3)
 ![Tailwind CSS](https://img.shields.io/badge/tailwind%20css-312E38?style=for-the-badge&logo=tailwind-css)
-![Redux](https://img.shields.io/badge/redux%20-312E38?style=for-the-badge&logo=redux)
-![Docker](https://img.shields.io/badge/docker%20-312E38?style=for-the-badge&logo=docker)
+![Styled Components](https://img.shields.io/badge/styled%20components-312E38?style=for-the-badge&logo=styled-components)
+![Redux](https://img.shields.io/badge/redux-312E38?style=for-the-badge&logo=redux)
+![WordPress](https://img.shields.io/badge/wordpress-312E38?style=for-the-badge&logo=wordpress)
+
+**Back-end & Tools**
+
+![Node](https://img.shields.io/badge/node.js-312E38?style=for-the-badge&logo=node.js)
+![NestJS](https://img.shields.io/badge/nestjs-312E38?style=for-the-badge&logo=nestjs)
+![PostgreSQL](https://img.shields.io/badge/postgresql-312E38?style=for-the-badge&logo=postgresql)
+![MySQL](https://img.shields.io/badge/mysql-312E38?style=for-the-badge&logo=mysql)
+![MongoDB](https://img.shields.io/badge/mongodb-312E38?style=for-the-badge&logo=mongodb)
+![Docker](https://img.shields.io/badge/docker-312E38?style=for-the-badge&logo=docker)
 
 <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=camillamendess&layout=donut&theme=tokyonight" height="180em"/>
 
